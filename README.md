@@ -2,9 +2,14 @@
 
 One small class for notes, frequencies, scales, chords and tempo. No dependencies, PHP 8.0 or newer.
 
+Install it from this repository:
+
 ```bash
+composer config repositories.music-theory vcs https://github.com/mixbeatly/php-music-theory
 composer require mixbeatly/music-theory
 ```
+
+Or copy `MusicTheory.php` into your project and `require` it.
 
 ```php
 use Mixbeatly\MusicTheory;
