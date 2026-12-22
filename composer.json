@@ -1,0 +1,30 @@
+{
+    "name": "mixbeatly/music-theory",
+    "description": "Notes, frequencies, scales, chords and tempo maths in one dependency-free PHP class.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "music",
+        "music-theory",
+        "midi",
+        "bpm",
+        "chords",
+        "scales",
+        "frequency"
+    ],
+    "homepage": "https://mixbeatly.com/",
+    "authors": [
+        {
+            "name": "Mixbeatly",
+            "homepage": "https://mixbeatly.com/"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "classmap": [
+            "MusicTheory.php"
+        ]
+    }
+}
